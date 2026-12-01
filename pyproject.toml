@@ -51,7 +51,7 @@ jupyter = [
     'pyvis',
     'lmfit',
     'jupyterlab_h5web',
-    'jupyterlab>4.0',
+    #'jupyterlab>4.0',
     'seaborn',
 ]
 gpu-action = []

@@ -283,8 +283,8 @@ services:
     environment:
       NOMAD_API_URL: "http://app:8000/backend/api/v1"
       BASE_URL: "/backend/north/"
-      OAUTH_CALLBACK_URL: "${NORTH_OAUTH_CALLBACK_URL:-http://localhost/backend/north/hub/oauth_callback}"
-      #OAUTH_CALLBACK_URL: "https://${NOMAD_SERVICES_API_HOST:-localhost}/backend/north/hub/oauth_callback"
+      #OAUTH_CALLBACK_URL: "${NORTH_OAUTH_CALLBACK_URL:-http://localhost/backend/north/hub/oauth_callback}"
+      OAUTH_CALLBACK_URL: "https://${NOMAD_SERVICES_API_HOST:-localhost}/backend/north/hub/oauth_callback"
       DOCKER_PREFIX: "nomad-oasis-north"
       DOCKER_NETWORK: &north-network-name "nomad_oasis_north_network"
     env_file:
